@@ -146,3 +146,8 @@ Elimina una desarrolladora existente a partir de su id.
 ### Respuesta correcta
 
 - Código: `200 OK`
+
+### Validaciones
+
+- `name` es obligatorio y debe tener entre 2 y 100 caracteres.
+- `country` es obligatorio y debe tener entre 2 y 100 caracteres.
