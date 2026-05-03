@@ -202,3 +202,11 @@ Permite buscar videojuegos por nombre y filtrarlos por categoría y/o por desarr
 ### Respuesta correcta
 
 - Código: `200 OK`
+
+### Notas
+
+- `title` es obligatorio y debe tener entre 2 y 150 caracteres.
+- `price` es obligatorio y debe ser un número mayor que 0.
+- `image` es opcional, pero si se envía debe ser una URL válida.
+- `category_id` es obligatorio y debe ser un entero mayor que 0.
+- `developer_id` es obligatorio y debe ser un entero mayor que 0.
